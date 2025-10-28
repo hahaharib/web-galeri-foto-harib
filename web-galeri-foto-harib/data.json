@@ -1,0 +1,38 @@
+[
+  {
+    "judul": "Air Terjun Gunung Seriang",
+    "lokasi": "Tanjung Selor",
+    "deskripsi": "Keindahan air terjun alami yang tersembunyi di tengah hutan Kalimantan Utara.",
+    "file": "uploads/foto1.jpg"
+  },
+  {
+    "judul": "Pantai Tanah Kuning",
+    "lokasi": "Kabupaten Bulungan",
+    "deskripsi": "Pantai indah berpasir putih dengan laut biru jernih dan suasana tenang.",
+    "file": "uploads/foto2.jpg"
+  },
+  {
+    "judul": "Gunung Putih",
+    "lokasi": "Tanjung Palas",
+    "deskripsi": "Formasi batu kapur putih yang menjadi ikon wisata dan spot pendakian populer.",
+    "file": "uploads/foto3.jpg"
+  },
+  {
+    "judul": "Pulau Sapi",
+    "lokasi": "Kabupaten Tana Tidung",
+    "deskripsi": "Pulau kecil dengan panorama laut biru dan terumbu karang yang menakjubkan.",
+    "file": "uploads/foto4.jpg"
+  },
+  {
+    "judul": "Sungai Kayan",
+    "lokasi": "Tanjung Selor",
+    "deskripsi": "Sungai terbesar di Kalimantan Utara, pusat aktivitas masyarakat setempat.",
+    "file": "uploads/foto5.jpg"
+  },
+  {
+    "judul": "Danau Jempang",
+    "lokasi": "Malinau",
+    "deskripsi": "Danau alami yang luas dengan suasana asri dan banyak dihuni burung air.",
+    "file": "uploads/foto6.jpg"
+  }
+]
